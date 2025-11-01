@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #f0f0f0;
+    padding: 20px;
+    text-align: center;
+}
+.opinion-form{
+    background-image:url('./WhatsApp\ Image\ 2025-11-01\ at\ 20.59.14.jpeg');
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+}
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+select, input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+}
+
+button[type="submit"] {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #3e8e41;
+}
+
+#submission-count {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.social-media {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.social-media a {
+    margin-right: 0 10px;
+    color: #ffa500;
+    font-size: 1.5em;
+    transition: color 0.2s ease;
+}
+
+.social-media a:hover{
+    color: #ffa500;
+}
+html {
+    -ms-text-size-adjust: 100%;
+}
